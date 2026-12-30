@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "seed": 42,
+    "days": 7,
+    "hours_per_day": 24,
+    "num_sites": 10,
+    "sectors_per_site": 3,
+    "total_cells": 30,
+    "total_rows": 5040,
+    "faulty_cells": 8,
+    "healthy_cells": 22
+  },
+  "faults": {
+    "SITE_02_S1": {
+      "site_id": "SITE_02",
+      "sector": 1,
+      "rat": "4G_LTE",
+      "primary_root_cause": "Weak Coverage",
+      "description": "RSRP < -105 dBm with elevated RRC setup failures (RRC Setup SR < 97%)"
+    },
+    "SITE_03_S3": {
+      "site_id": "SITE_03",
+      "sector": 3,
+      "rat": "4G_LTE",
+      "primary_root_cause": "Interference",
+      "description": "Strong RSRP > -88 dBm with degraded SINR < -1 dB and RSRQ < -14 dB"
+    },
+    "SITE_04_S2": {
+      "site_id": "SITE_04",
+      "sector": 2,
+      "rat": "4G_LTE",
+      "primary_root_cause": "Capacity Exhaustion",
+      "description": "Peak DL PRB Utilization > 88% with degraded DL throughput"
+    },
+    "SITE_05_S1": {
+      "site_id": "SITE_05",
+      "sector": 1,
+      "rat": "4G_LTE",
+      "primary_root_cause": "Mobility Drops",
+      "description": "Elevated Drop Call Rate (DCR > 0.8%) and degraded Handover SR (HOSR < 95%)"
+    },
+    "SITE_07_S2": {
+      "site_id": "SITE_07",
+      "sector": 2,
+      "rat": "5G_NR",
+      "primary_root_cause": "Weak Coverage",
+      "description": "RSRP < -105 dBm with elevated RRC setup failures (RRC Setup SR < 97%)"
+    },
+    "SITE_08_S1": {
+      "site_id": "SITE_08",
+      "sector": 1,
+      "rat": "5G_NR",
+      "primary_root_cause": "Interference",
+      "description": "Strong RSRP > -88 dBm with degraded SINR < -1 dB and RSRQ < -14 dB"
+    },
+    "SITE_09_S3": {
+      "site_id": "SITE_09",
+      "sector": 3,
+      "rat": "5G_NR",
+      "primary_root_cause": "Capacity Exhaustion",
+      "description": "Peak DL PRB Utilization > 88% with degraded DL throughput"
+    },
+    "SITE_10_S2": {
+      "site_id": "SITE_10",
+      "sector": 2,
+      "rat": "5G_NR",
+      "primary_root_cause": "Mobility Drops",
+      "description": "Elevated Drop Call Rate (DCR > 0.8%) and degraded Handover SR (HOSR < 95%)"
+    }
+  }
+}
